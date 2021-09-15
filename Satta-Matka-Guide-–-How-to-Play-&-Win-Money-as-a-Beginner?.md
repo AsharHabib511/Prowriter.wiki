@@ -1,0 +1,13 @@
+If we talk about Satta then we all know that it is the broader term which you generally use in betting for Indian bettors. [Matka](https://satta-matka.com/) is the term which is used on conjunction with the Satta which is known to be the most popular betting platform in India which is getting increasingly popular with time. It would not be wrong to say that this platform is one of the best mediums which will enable you to make some handsome money in less time. 
+What do you know about satta bazar?
+Satta bazar is known to be a highly local Indian term which is connected with the betting market. We know how much the trend of betting is getting popular in the Indian population and they are spending enough of their time in the [Satta](https://satta-matka.com/) gaming. 
+What is the Famous Form of Satta?
+Matka is known to be the combination of number based and as the lottery game in which you have to choose the numbers and play your luck with. You will choose the number and check out if the number has reached to its ensuing place or not. In short, Satka Matka is all about the lottery game which is based on gambling as well. 
+Introduction about Matka Satta
+Matka satta has made itself to be one of the well-liked forms of the betting in India. In the Matka Satta the slips are pulled from the larger earthenware pot which is known as matka. If we talk about the announcement of the winners, they are generally declared with playing cards. This lead person who will be running the whole syndicate of the matka gambling is known as matka king.  
+How you can play matka?
+Now without wasting any time, let’s talk about how you can play [satta matka](https://satta-matka.com/) as a beginner! For the beginners, it would not be easy to grab handsome money, but it will allow you to learn with some strategies which are helpful in knowing about what this whole gambling concept is about. 
+As a player, you have to choose 3 numbers from the set of 0-9 numbers. If you are choosing 5, 3 and 6, you will add all these three digits to get the final Satta Matk number of yours. Later on you will choose the second set of your numbers which you will from the exact set. But make sure that these numbers are different from those which are not from the set number one. 
+How Do You Win At Matka?
+If you want to gain some victory, you should be having various payouts which are ranging within the 9/1 to 999/1. You are free to place as many bets and on various numbers of your own wish. But you should also accept the reality that this game is all about the luck. You cannot win this betting game if you are not aware from the betting strategies.
+You should watch some videos and make sure you read with some guides to know how this whole art of Matka market works!
