@@ -1,0 +1,16 @@
+A reliable and portable generator will provide you with all the basic household energy needs once the power goes out. For that reason, you should hence choose for a gas-powered model. If the machine runs out of gas, however, it can look dirty and noisy.
+In order to make some electricity, solar generators harvest energy from the sun. Moreover, they do not rely on fossil fuels to make electricity. A portable generator powered by a solar panel has always been a good choice.
+What are the benefits of solar generators?
+With the [Poweroak Bluetti 1500Wh](https://poweroak.es/) solar generator, the compact components of each generator work together to provide a portable unit with advanced technology. As compared to the larger portable systems, smaller systems work in a similar manner, but they might show results slowly.
+Among the basic components of Poweroak solar generators are solar panels, which are responsible for converting sunlight into electricity. However, they also contain batteries to store power and charger controllers to regulate the flow of current into the batteries.
+What is the best model of solar generator for a beginner?
+It is extremely important to read many reviews of different models in addition to comparing prices so that you can simplify your shopping process. The working processes and requirements of every [Poweroak Bluetti](https://poweroak.es/) model differ completely from one another.
+Look for the one that has the capacity to power more of the home's devices once you decide to buy one. Your choice of voltage will be determined by the number of devices you have.
+Typical household energy use is about 25,000 watts per day or 1000 watts each hour. A solar generator can produce electricity up to almost 5,000 watts per hour in the majority of cases. The supply of basic electricity is a little unreliable when it comes to gas-powered generators. They can only perform well while their gas tank is full. 
+What is the actual size of solar generator?
+There are two types of solar generators, which are continuous and surge, based on their power ratings. Power is produced by the generator as continuous watts. Full-size refrigerators typically consume 500 watts of power on a daily basis. For example, a coffee maker uses just 1500 watts per day.
+The surge watt rating reflects how well your generator is able to start various electric motors when there is a sudden burst of power. Many of the Poweroak Bluetti AC50 generators will also have difficulty running high-power appliances like air conditioners, pumping systems, and clothes dryers. However, if you manage the power watts, you can better manage the whole energy.
+What is the number of charging ports?
+It has multiple charging ports to power up a variety of devices all at once with the [Poweroak Bluetti 500wh](https://poweroak.es/) AC50. As you charge more devices, the faster the power will be depleted.
+With this power pack you can charge your smartphones, tablets, e-readers, action cameras, and more with four USB ports. In addition, it contains the USB-C fast-charging port so that you can even charge your iPhone or the Android device.
+For boating enthusiasts, there is an available 12V marine socket and two round-pin DC outs for tyre pumps and lights.
