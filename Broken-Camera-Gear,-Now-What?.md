@@ -25,11 +25,11 @@ Step 5: How to check the quality of your repaired gear
 It’s likely been at least two weeks, maybe a couple months, and you’ve been so patient because you know how busy those repair techs are. But, alas! The day has arrived, your repaired equipment has returned.
 You should receive it as well packed as you sent it. (If you have any concerns whatsoever, it never hurts to take out your smart phone and make an unboxing video. You don’t have to share it with anyone, but you will always have proof in case you need it.)
 Unbox the item, save the paperwork/receipt somewhere safe in case you need it, and test the functionality of your repaired item. As long as everything seems to work correctly, then that’s all she wrote. Keep on trucking and be more careful next time!
-For any questions, concerns, or further assistance, please reach out to us here.
+For any questions, concerns, or further assistance, please reach out to us [here](https://riversidephotographywichita.com/?page_id=8).
 Thanks for reading,
 
 Jesse McCullough-Wilson
-Riverside Photography
-riversidephotowichita@gmail.com
-Facebook | LinkedIn | Instagram
+[Riverside Photography](https://www.facebook.com/riversidephotowichita)
+[riversidephotowichita@gmail.com](https://riversidephotographywichita.com/?page_id=8)
+[Facebook](https://www.facebook.com/jesse.mccullough.756/) | [LinkedIn](https://www.linkedin.com/in/jmccmw) | [Instagram](https://www.instagram.com/jmccworks/?hl=en)
 (316) 239-8809
