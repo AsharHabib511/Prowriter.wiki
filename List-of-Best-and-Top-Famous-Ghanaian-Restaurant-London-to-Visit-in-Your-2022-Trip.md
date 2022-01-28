@@ -1,0 +1,16 @@
+There are so many culturally diverse restaurants in London, so no matter what you're looking for -- a South African braai or an authentic Thai curry -- there's a place that'll fulfill your taste buds. There are many African restaurants in London that you should try if you are planning a trip there.
+The following article contains a collection of restaurants with flavours from all four corners of Africa. On this list, you will find everything from the Mediterranean flavours of North Africa to the traditional eating with your hands in a famous [Ghanian Restaurant London](https://soundsdafrique.com/blog/5-ghanaian-restaurants-you-must-visit-in-london).
+I Go Chop
+Make a trip to I Go Chop if you want great and have some delicious food. There are some of the best and the Nigeria's most popular dishes at this Nigerian street food restaurant. The three bases of a meal are white rice, as well as yam porridge, and thejollof rice. 
+There are then stews and side dishes to go with it. It is always my preference to have Jollof rice as a base, but the I Go Chop team will be able to recommend which base complements which topping the best.
+Flavourz Africana
+In the location of North West London, Flavorz Africana is known to be the family-run Nigerian restaurant. A great deal can be found at the Nigerian restaurant for the best of Nigerian cuisine. You can share portions well here, so if you're not sure what to order but want to try something new, go half and half with your dining companion. Visit it for the [afrobeats day party London](https://soundsdafrique.com/blog/afrobeats-djs-v-afrobeat-bands) right now!
+I had jollof rice and fried rice regularly because I had family from Nigeria. The food at Flavourz Africana is as good as home-cooked food. Many African families eat Jollof rice. The intense taste is from the combination of tomatoes, peppers, onions which are fried, seasoned, and cooked together with rice.
+Afrik ‘N’ Fusion
+As the name suggests, it's all about Africa and Fusion. The restaurant in Fulham offers fusion dishes drawn from several countries in Africa. Afrik 'N' Fusion serve great food and create a great atmosphere.
+People regularly return to Afrik 'N' Fusion because of the smell that comes from the kitchen, the Afrobeats being played, and the delicious food. The Suya is a spicy dish. Suya is a spicy meat popular in Western Africa, usually beef. Marinated with the Suya spice and then grilled, the meat is thinly sliced. A trip to Africa 'N' Fusion is not complete without trying Suya, whether its beef, chicken or lamb.
+Zayane
+You can walk to Portobello Market from Zayane, which is located in West London. Traditional Moroccan dishes are found to be offered at the Moroccan restaurant with some series of modern twist.[Get party tickets](https://soundsdafrique.com/tickets) to enjoy their festivities as well. 
+In the tagine pot, Zayane prepares and serves his variety of tagines. The traditional Moroccan mint tea is a great way to end your meal. Zayane also offers a great Moroccan breakfast if you're in the mood for a nice breakfast.
+When I was a child, I had a Moroccan best friend who made every dinner an event. Zayane has a similar vibe. There is a great wait staff that takes great care of you and recommends dishes that you can try if you need some suggestions. 
+
