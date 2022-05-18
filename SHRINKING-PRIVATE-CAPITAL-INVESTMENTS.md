@@ -1,0 +1,9 @@
+(HOW IT AFFECTS GLOBAL INDUSTRY GROWTH)
+In recent years and months, there has been significant decline in Global Investment Capital from both the Public Investors and the Private Sector Investments. Safe to say that the recent global conflict crises in Europe have created even more catastrophe for growing industry sectors globally. In summary, the resultant effects of these shrinking investments includes a combination of most of the following, Economic recession, Higher Inflation, Higher Interest Rates, Lower wages, Unemployment  and general unrests. 
+Policy makers in addressing the impact of the economic slowdown are increasingly focusing economic policies designed to counteract poverty with special incentives to private sector investors who have liquidity idling away in Investment banks. Private Investors with the enabling laws and Investment Guarantees are increasingly able to take up the Risks of Investing in Huge Global Infrastructural projects as well as all production industries.  Private Investors are increasingly bridging the gap for such services as Loans, Investment Capital, Joint Venture Finance, Equity Finance ETC.
+Alden Finance Limited and its Global Private Investment Pool have continued to bridge this Capital Investment Gap through Global Financing in all key Industry Sectors with growth potentials. Alden Finance has achieved these successes by ensuring private Investor Capital is Securely Guaranteed against intentional defaults. Alden Finance Limited is always open to new Global Investment Partnerships that guarantees growth and positive ROI to our Private Investor Pool.
+Free Global Consultations
+ALDEN FINANCE LIMITED
+GLOUCESTER, UNITED KINGDOM
+[www.aldenfinance.co.uk](http://www.aldenfinance.co.uk/) 
+[info@aldenfinance.co.uk](mailto:info@aldenfinance.co.uk)
