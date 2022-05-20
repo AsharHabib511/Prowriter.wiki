@@ -1,0 +1,16 @@
+This guide is all about how you can find a reliable shipper expert from [shippers list for freight brokers 2022](https://www.myepiclist.com/).
+There are a number of reasons to use a freight forwarder, you may have purchased the item nationally or you may need to obtain the item (s) to send to the customer and you are looking for an easy and cost-effective way to do so. Whatever the reason, this guide has been compiled to help you choose a high quality carrier.
+The article below covers a number of things you should focus on, including law, insurance, quality and freight forwarding experience. 
+Do they have good insurance to protect your goods from shipping?
+It is likely that a shipping company hired by a freight forwarder or brokerage company will have more than enough insurance for you to cover the value of your belongings in the event of an accident, but it is good for the broker to have insurance as a well. 
+You want your broker to get good insurance if the shipping company operates with expired insurance or the broker forgets to check the shipping companies' insurance in the first place. However, you want to make sure that you are covered.
+A reputable freight forwarder has this insurance and will probably provide you with a copy before you can claim it. You want to see a minimum liability of 1 million, a shipment of 250,000 (unless the value of your items is obviously higher) and an error and loss policy is always a good idea.
+Can you find non-bias references or references? 
+A good freight forwarder will probably have Google reviews on previous shipments, but keep in mind that it may be higher on the negative side because someone with good experience will be less likely to spend hours on their plan to get one.
+The best place to start is from a friend or colleague who is engaged in shipping. There is a high probability that they have used one or more freight forwarders before you have to point in the right direction.
+The broker can also provide references, but if it is not from a large reputable company, it will probably not be useful. Do consider this tip in mind when searching through [shippers list for freight brokers free](https://www.myepiclist.com/).
+Do they have vast experiences in freight shipping?
+Another important part to look for is whether the broker has experience in freight forwarding. You want to make sure they know what they are doing, because moving cargo is not as easy as calling a truck company and sitting down.
+They may have experience in moving dry vans, but no experience in moving agricultural machinery. Different types of cargo have many different requirements for their transport. If the item goes international, you want to make sure the broker has experience with it, as errors can cost $ 1,000.
+Conclusion 
+An experienced broker will answer all your questions regarding the transfer of shipments. A broker searched from [shippers list for freight brokers](https://www.myepiclist.com/) with a good score in the above 4 areas will ensure that your shipment will move quickly, on time and within budget.
