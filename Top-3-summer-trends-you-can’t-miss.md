@@ -1,0 +1,11 @@
+Summer is the perfect time to wear loose-fitting clothing, which means cropped tops, wide-leg pants, loose shirts, oversize blouses, and, above all, dresses, and maxi dresses with plenty of room to breathe. Dresses are always a great option to wear on hot summer days, and this summer the trend is to wear boho dresses or plus size maxi dresses.
+Boho Dresses 
+If you want a boho summer look, choose a sleeveless maxi dress with plain colors or geometrical patterns, you could also choose a V-neck casual dress with a floral design. Keep in mind that Boho dresses come in different shapes and colors, but whether you go short or long, boho dresses should always be lightweight and loose-fitting.
+A boho look ought to be relaxed and free-spirited, while also being glamorous and stylized. The boho dress stands out from other dresses for its tasteful yet bohemian look, breathable fabrics, and floral patterns. Both casual and appealing, the boho dress will be the perfect addition to your wardrobe. Definitely, a must-have for this summer season!
+Plus size boho maxi dresses 
+A plus-size Boho maxi dress is that casual-cool option your wardrobe needs this summer. The flattering floor-skimming silhouette provides equal parts comfort and elegance. Most plus size boho maxi dresses have floral patterns of lightweight fabric, but if you feel in the mood, you could wear vibrant summer colors such as orange and yellow (besides the classic black and white). This summer enrich your wardrobe by choosing a Plus size Boho maxi dress. 
+
+Sunflower Pants Jeans 
+With their bright sun-like yellow petals, sunflowers are the embodiment of summer. So, this summer wearing sunflower-inspired clothing is going to become a trend. Denim pants or jumpers with printed sunflowers are in. Just make sure to choose relaxed-fitting clothing, so, if you want to wear sunflower pants jeans choose loose-cut jeans or plus size jeans. Casual oversized sunflower jumpers of lightweight denim are a great option as well just make sure to wear them with cropped tops for a chic look. 
+Now you know, from Plus-sized Boho maxi dresses to sunflower-inspired pants, these are the trends you shouldn’t miss this summer. 
+[Noracora](https://noracora.com/) has many different styles of plus size bohemian dresses to choose from, there is sure to be one that suits you!
