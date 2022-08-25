@@ -1,0 +1,15 @@
+A non-fungible token, also known as an [NFT](https://www.studioflo.fr/), is a unique digital asset that has the ability to be traded. It is stored on the distributed ledger. A regular NFT will often just have an asset that is visual, but music NFT will have assets that are both visual and musical.
+When you possess an asset on a blockchain, such as an NFT, it is simple to determine who the data's owner is and how to access the information in question. Due to the fact that a blockchain is a decentralised system, virtually anyone can take part in it so long as they have a reliable internet connection and sufficient funds in their electronic wallet to cover the cost of the transaction. 
+Is it putting together music communities?
+Fans that participate in non-monetary fan interactions (NFTs), such as contributing money or purchasing a T-shirt, without the expectation of receiving any return on their investment, might they be able to have the best of both worlds. 
+That varies from individual to person. NFTs, on the other hand, may provide more than simply a means to make money. They may also provide a feeling of community and of one's place in the world. 
+According to McCulloch, the primary reason he invests in non-profit organizations (NFOs) is so that he may support causes that are important to him, including diversity, equity, and inclusion in web3.
+By providing holders of [music](https://www.studioflo.fr/) NFTs with exclusive benefits and access to a select set of fans, musicians are increasing the likelihood that music lovers and investors will purchase music NFTs.
+How you can buy Music NFTs?
+Let's discuss how and where music NFTs can be bought and sold now that we've established what music NFTs are and how they might be utilised in the future.
+Opensea and Nifty Gateway are two of the most common destinations for people who want to purchase and trade music NFTs. Marketplaces for a particular variety of music NFT known as a limited digital asset (LDA) have recently emerged online, with new sites like as Royal, Opulous, Catalog, and Sound XYZ among them. 
+The purpose of a licensor's distribution agreement (LDA) is to enable people who own music to share and remix it, as well as to let [artist](https://www.studioflo.fr/)s share royalty’s rights with their fans and give each fan a specified percentage of the total.
+How to sell music NFTs?
+In order to profit from selling NFT artist music, you will also need to sign up for an account on an NFT marketplace and link your digital wallet to Ethereum. 
+There are several markets that will not admit artists unless they have been specifically invited or have submitted an application. The vast majority of the time, merchants is required to pay "gas fees" in order to make an NFT collection and mint it.
+Create the music NFT collection that you intend to sell as the following stage in the process. Pick and choose which of your songs will be included on the album, and give each one a cover.
