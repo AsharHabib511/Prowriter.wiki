@@ -1,0 +1,16 @@
+Using a service of [translation in Dubai](https://www.uaetranslation.com/) has a lot of benefits, but how do you find the right one for your needs when there are hundreds of them? Not only do you need to ask about the pricing, but you also need to make sure you will get the help and services you need. When you're comparing different companies, make sure to ask the following important questions:
+Does the translation company give instant quotes? 
+Many companies that translate documents will give you an instant quote online, which can help you better plan your budget. All you need to do is submit the details of your project and include your contact information. 
+In some cases, a representative or account manager will look over the details of the project and send you a quote based on the information you gave them. In other cases, the company will give an online quote right away. In either case, you can quickly get a rough idea of how much your translation project will cost.
+What kinds of services for translation are there? 
+A professional company that has been around for a long time and has a lot of experience may offer more than one type of translation service that is specific to an industry. This means you can count on a better product because the person doing the translation will probably have a deeper understanding of the terms and ideas in your field. 
+Business and financial translations, translations of marketing brochures, translations of intellectual property law and patent contracts, translations of scientific manuals or textbooks, and translations of pharmacology or medical reports are all examples of translations that are specific to a certain industry. 
+Find out what kinds of specialised services are offered so you can be sure to get a good product.
+How long will it take to translate the document? 
+Some document translation companies can finish small jobs in 24 or 72 hours, while others can take anywhere from 5 business days to a couple of weeks. Make sure you know how long you think it will take to finish your project so you can keep the rest of your projects on track.
+How much experience do they have?
+Some companies performing [legal translation in Dubai](https://www.uaetranslation.com/legal-translation-dubai/) check each candidate to make sure they meet certain qualifications for a translator. 
+Find out if the company accepts translator groups like TRANSLEX, ATA, and the U.K. Institute of Translation and Interpreting, as well as the United Nations.
+Will there be a project manager? 
+Most companies that translate documents will give you a project manager or account manager who will take care of every step of the process. This makes it easier to keep track of how your project is going. And if you have any questions, you can ask them right away and get a quick answer. 
+Account managers or project managers in [Translation Company in Dubai](https://www.uaetranslation.com/legal-translation-company-in-dubai/) will also send you the final bills and invoices for your project and can tell you more about how much it will cost to translate your documents.
