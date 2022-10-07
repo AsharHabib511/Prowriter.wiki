@@ -1,0 +1,13 @@
+Fugetek USA, one of the leading consumer related technology sellers on Amazon has announced a new addition to its line of successful products, the Fugetek 48″ Portable Bluetooth Selfie Stick & [Tripod](https://www.fugetek.com/2022/09/30/fugetek-usa-launches-its-new-bluetooth-selfie-stick-tripod-on-amazon/) at an amazing sale price of $16.99. 
+Fugetek USA is always associated with sophisticated and modern high quality products and its Bluetooth selfie stick tripod  is receiving very good reviews from customers. 
+Fugetek USA, which sells the Fugetek Bluetooth [Selfie Stick](https://www.fugetek.com/2022/09/30/fugetek-usa-launches-its-new-bluetooth-selfie-stick-tripod-on-amazon/) Tripod is expecting a great response for this product. The company stresses the fact that they have manufactured the Fugetek Selfie Stick Tripod with the highest quality material. The Selfie Stick has a removable Bluetooth Remote which allows for easy setup, allowing easy pairing with most smart phones on the market. 
+The special 180° adjustable head allows the selfie stick to adjust the position according to the specific picture being taken. With no assembly required, the new Fugetek Bluetooth Selfie Stick Tripod works with iPhone and Android Phones or any Smart phone with Bluetooth feature. 
+The Fugetek selfie stick for iPhone is the perfect ready-to-go accessory. The company’s spokesperson, said “We are thrilled to be able to introduce our newest selfie stick, the Fugetek Bluetooth Selfie Stick Tripod, just in time for the holidays. Everyone needs a selfie stick these days, and the Fugetek Bluetooth Selfie Stick Tripod is easy for everyone in the family to use.”
+Fugetek products are developed with the utmost care and using the most advanced technology and high quality materials. This Fugetek Bluetooth Selfie Stick Tripod is not only rich in quality but is also modern and can be used by all age groups. 
+To learn more about Fugetek products, visit the Fugetek Amazon Store at: 
+https://www.amazon.com/dp/B081V95FMZ
+About Fugetek USA: Fugetek USA specializes in consumer electronics and accessories, and offers high quality products to our customers. Our products include Selfie Sticks, Tripods, [Ring Lights](https://www.fugetek.com/2022/09/30/fugetek-usa-launches-its-new-bluetooth-selfie-stick-tripod-on-amazon/), and LED Desk Lamps. All of the products are innovative and come to the market only after thorough quality control. 
+Fugetek USA operates in the USA and sells internationally. 
+Media Contact: [support@fugetek.com](mailto:support@fugetek.com) 
+Telephone: 713-787-9350 
+Address: 5904 Jessamine St, STE A-17 Houston, TX 77081
