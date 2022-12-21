@@ -1,0 +1,16 @@
+An [online druckerei Greifswald](https://www.druckereimv.de/) is not at all out of date. If anything, there is more demand than ever for printing services. You just have more ways to print in the digital age, not less. 
+Even if you have a website and are active on social media, that doesn't mean that's all you need to do to market your business. You will still need to do a lot of marketing in the real world.
+Give your customers something to go
+Your online presence is important, but what about telling people you exist before they go online? Customers will remember you by the business card you give them. It will list everything important about your business. Don't forget that not every customer shops online. You can reach out to both types of customers if you print business cards.
+Your business card should have a few important facts about your company. Don't forget the website address because it tells people who you are and what your website is about. You can give someone a business card, especially if you start talking to them. This will remind them to look you up on the Internet.
+Send your advertising to a real mailbox
+Email marketing is effective, but sometimes your important message ends up in someone's spam folder. Sending postcards through regular mail lets you reach more people. You can print postcards at an [online druckerei Mecklenburg](https://www.druckereimv.de/), where you can also get the graphics you need to give you the edge you need.
+The postcard is a great way to let people in the area know where you are and to let your regular customers know about a new deal. When you send a postcard through the regular mail, you stand out from the rest. 
+Photos can help you sell your product
+Whether you're a restaurant, a photographer or any other local business, you need to think about what customers are looking at when they walk through the door. You can put any picture you want on the wall, but it won't help. At every possible chance, you should be thinking about how to sell to your customers.
+An [online druckerei Neubrandenburg](https://www.druckereimv.de/) is the place to go to get wall graphics printed. You can choose the size and even opt for something that is back-lit. Remember that most people who walk into your storefront will shop with their eyes. 
+Tell people about what you do online
+Search engine optimization is a big deal for a lot of businesses. While your competition is fighting it out with keywords, you can get your customers in another way. Tell the people in the area about your site. 
+If they know the website address, they won't need to type keywords into a search engine. This way, they will avoid all of your competitors.
+You can let people in your area know about your online presence in a few ways. Think outside the box and keep in mind what kind of business you are running. 
+People can get your website address if you give them a brochure at a local event, if they see a poster in a local business, if they try to drive by your storefront, if they get a flyer in a parking lot, or if they pass your car in traffic. Once they're on your website, it's up to you to make the sale.
