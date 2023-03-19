@@ -1,0 +1,14 @@
+Wasps can be a huge problem for people who live in their own homes. But getting rid of a wasp is dangerous and, in the worst case, can kill. 
+One homeowner recently found out the hard way that it's important to get rid of them safely. CBC news says that a man on Rockwood Avenue put gasoline on a nest and set it on fire. However, the fire quickly spread to his house.
+If you want to perform [wasp control Kitchener](https://www.ecopestcontrolinc.ca/why-is-it-important-to-hire-wasp-control-kitchener-services) in a colony, it's not a good idea to try to burn it down. If you want to get rid of wasps in a safe way, here are some ideas.
+To get rid of wasps, you should think about hiring a pest professional
+The best way to get rid of a swarm is to call a pest control company in your area. This is especially true if you are allergic to bee stings or if the nest is in a place you can't get to, like a wall, an attic, or a concrete floor.
+Even if you aren't sensitive, getting stung over and over again can be very painful or even kill you. To get out of the nest on your own, you'll need to do some planning.
+Wearing safety gear before entering into wasp colony
+Wearing safety gear will make it less likely that you will get stung when you get rid of a wasp colony. Wear long pants, socks, boots, a zipped jacket, a scarf around your neck, and gloves to hide as much skin as possible. 
+Protect your head and face by wrapping a scarf around your neck and mouth and putting ski masks or safety eyewear over your eyes.
+When removing wasps, the time of year and day are very important
+It is best to get rid of a nest as early as possible in the year. In the spring, the wasps get friendlier and the population gets smaller. At the end of summer, when the new kings are being born, the fighting gets worse.
+You may not have to destroy the nest if you don't find it until late summer or autumn. If it gets cold where you are, the population will die off on its own, and the nest is easy to get rid of. Then, think about what you can do next year to keep birds from nesting on your property.
+To perform [wasp removal Kitchener](https://www.ecopestcontrolinc.ca/why-is-it-important-to-hire-wasp-control-kitchener-services) of a nest by yourself, do it late at night or early in the morning. It's the time of day when wasps are the least busy, so they'll move more slowly and try to attack you less. But if you want to be sure, it's best to hire a professional who knows how to get rid of wasps.
+Before you spray the colony, make sure the insects have a way out and a clear road to safety. As soon as you start spraying for [pest control Kitchener](https://www.ecopestcontrolinc.ca/), they will all rush out. Take cover right away after shooting at the nest, and wait at least 24 hours to see if it is safe to approach and remove.
