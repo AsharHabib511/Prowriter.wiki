@@ -14,5 +14,5 @@ They perform extensive moisture testing
 Companies that specialize in pest control also make it a point to inspect your home for sources of moisture to ensure that their rat control methods are effective. Rats prefer to make their homes in areas that are constantly muddy and have water in or near them. 
 Ants and spiders may find their way into your home due to the dry conditions outside.  Therefore, experts make sure there is a good balance of moisture in the soil.
 Conclusion
-[Pest control Kitchener](https://www.ecopestcontrolinc.ca/why-is-it-important-to-hire-wasp-control-kitchener-services) companies start their complete task from inspection, evaluation, questioning session, treatment of pests, reviewing the report and at the end meet up session with the house owners. 
+[Pest control Kitchener](https://www.ecopestcontrolinc.ca/pest-control-services-in-kitchener-waterloo) companies start their complete task from inspection, evaluation, questioning session, treatment of pests, reviewing the report and at the end meet up session with the house owners. 
 It takes a lot of time and effort to see positive outcomes. Family and friends who have used professional pest control services before can offer valuable insight.
