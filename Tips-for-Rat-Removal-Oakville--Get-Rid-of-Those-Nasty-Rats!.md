@@ -1,0 +1,14 @@
+Rats have been a problem for humans since the beginning of society. What went wrong? Well, rats have figured out that living near people gives them a lot of food and a safe place to have their babies. 
+Rats may not be sick themselves, but they often bring insects and parasites that can kill people. Thus, rats often get into our food, which can put us at risk for diseases they carry. They can also hurt us indirectly by living so close to us that mosquitoes can get into our homes.
+Rats can cause a lot of problems for people who live in their homes. Rats make nests in the walls and attic, making annoying scratching sounds, chewing on electrical wiring. This can start fires, and getting into the kitchen pantry.
+Rats can spread diseases and parasites to humans through their faeces and urine. If you have any of these problems, you need to perform [rat removal Oakville](https://www.ecopestcontrolinc.ca/how-does-a-mouse-trap-functions-in-rat-removal-oakville) in your home as soon as possible before the problem gets worse.
+How to keep rats away? Helpful tips to follow
+If you want to perform [rat removal Kitchener](https://www.ecopestcontrolinc.ca/effective-ways-to-trap-rats-with-rat-control-and-removal-kitchener-services) in your home, the first thing you need to do is seal up all the places they can get in. Before you do anything else, you need to seal the entry places. If you don't, none of the other tips will work.
+Once you've closed off all the ways they could get in, you'll need to set traps to kill them. Do not try to poison the rats, because that will only make the situation worse. You can set both deadly and non-lethal traps in the places where they are most likely to be (attic, walls, etc.).
+After you kill the rats, you have to get rid of their bodies and clean and cleanse the places where they lived.
+The best way to keep rats from coming into your home is to keep it and the area around it very clean. Put all of the food in your pantry in pots made of steel or clay. Every day, sweep the floors in your house and pick up any piles of wood, tools, or soft things that animals could use as nests that are outside. If you take away the rats' food and places to live, they won't have any reason to stay.
+Until now, cats have been the best way to keep the number of rats to a minimum. Keep a cat outside or let in another attacker, like a snake that doesn't bite. You can also get birds like hawks and owls to come to your property by making breeding boxes.
+Conclusion
+Having rats in or near your home is annoying and dangerous. These tips for getting rid of rats on your own are helpful, but nothing works as well as calling a professional rat removal Guelph service. 
+A professional can not only get rid of the rats in a safe and friendly way, but they can also tell you how to keep them from coming back.
+For more details click https://www.ecopestcontrolinc.ca/
