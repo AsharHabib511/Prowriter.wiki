@@ -1,0 +1,16 @@
+When you pack with corrugated cardboard, you get a lot of benefits that you can't get with any other material. In general, [custom corrugated box](https://www.emanspackaging.com/) is the best way to pack fragile things because they last a long time and provide padding.
+These boxes take less space due to small size
+Corrugated boxes don't take up much space because they are so small. Not only are these packages easy to carry, but they are also very light. These containers are strong enough to not break even if they are stacked 25 to 30 feet high. 
+Plus, these boxes can be put away in the storeroom because they are made to fit a wide range of sizes of pallets and crates. Some of these trash cans have handles and other features that make them easy to use.
+Helps with the best protection of items
+The items inside are protected from wear, static electricity, wetness, oil, and grease, among other things. Unlike the wooden box, which can be opened and closed more than once, you can't just walk away with the things in the boxes until the boxes are completely ripped.
+These boxes are great for sending a wide range of things
+Because they can fit almost anything, these boxes are great for sending a wide range of things, no matter what size or shape they are. Do the things you need to ship weigh a lot, go bad quickly, or break easily? There are no problems with either the 34-item consumer packs or the corrugated boxes that are used for shipping. 
+They can be recycled, re-pulped, and made into new boxes
+Corrugated boxes are made from Kraft paper, which is a renewable resource. Plastic, metal, and glass cases, on the other hand, are not. Because of this, these containers are good for the earth and help keep the balance of nature. 
+These [custom CBD packaging](https://www.emanspackaging.com/product-category/cbd-packaging/) boxes can be recycled, re-pulped, and made into new boxes; they can have a good effect on the environment.
+How corrugated boxes are made?
+Corrugated paper boxes aren't put inside any other kind of box or container before they are shipped or packed. Instead, they are sent as a group, which is called a pack. Where these pots are made is under the box trees.
+Corrugated paper is the main building material for the packages themselves. When making these containers, it is important to think carefully about the shape, size, color, and durability of the end product, among other important things. 
+There are usually four different kinds of corrugated boards: single faced, single walled, double walled, and triple walled. The process of making these boards involves a series of tools called a "corrugating line," and one of those lines is where these boards are made. 
+They are made into cardboard boxes by cutting them to the right size and giving them the right shape. Machines that can change the shape and size of [e-liquid packaging](https://www.emanspackaging.com/product/custom-wholesale-tobacco-packaging-boxes/) give them their best look. Die-cutters and Flexo-folder-gluers are two of the most common types of tools that are used for this purpose.
