@@ -1,0 +1,15 @@
+Rats are much more difficult to exterminate than cockroaches or ants. Roaches and ants are easy to exterminate using pesticides. But rats are an exception to this rule. You'll need to take an entirely different [rat removal Kitchener](https://www.ecopestcontrolinc.ca/effective-ways-to-trap-rats-with-rat-control-and-removal-kitchener-services) approach. 
+Rats outsmart insects like ants and beetles because of their acute sense of smell. They'll do whatever to survive and avoid being kill away by the sprays and insecticides. You'll need to employ several do-it-yourself pest management strategies to get rid of the rats.
+First step is to locate their nesting areas
+If you've decided to clear your home of rats on your own, the first step is to locate their nesting areas. Now that you know where they reside, you must determine how they enter your home. This is how they will be able to break into your home. They have multiple points of entry, including the doors, the roof, and the basement. 
+Do what you can to prevent the rats from entering the house. Rats typically like calm, dimly lit environments. Ensure that your closets are free of fur balls. 
+Make a note of all the gloomy areas in your house. Also, watch for the rat poop they leave behind as they venture to and from their burrows.
+Gather the tools necessary to dispose of the rodent problem
+Finding the rat's nesting area is the first step in deciding how to eliminate them. Gather the tools necessary to dispose of the rodent problem. Depending on their habitat, the most effective method for [rat control Kitchener](https://www.ecopestcontrolinc.ca/effective-ways-to-trap-rats-with-rat-control-and-removal-kitchener-services) may differ. 
+Think about how simple it is to get there. If the space where the rats live is open and spacious, you should use a snap trap. Snap traps are practical tools for eradicating rats in open areas. By offering food, this trap will successfully catch the rat. 
+When a rat takes the bait, you have to release the spring lever, effectively shutting off the device. The rat is killed instantly in this trap, so it doesn't have to suffer the humiliation of being caught.
+You should set a glue trap
+If the rats are in a limited space, you should set a glue trap. The glue trap has a long strip of a substance that appears to be glue and is covered in plastic. These glue traps may be found at any shop selling pest control products in the UK. 
+The trap is remove off from its packaging and placed in the affected region. The rat will become permanently trapped inside as soon as it steps on it. The rat will escape from this trap. 
+However, the rat has no way of escaping the glue trap. A plastic bag is attached to the glue trap, where the rat will become trapped. You can safely dispose of this plastic bag. The rat in the plastic trap will be safe from predators. 
+You can eliminate rats and other mice and prevent them from returning with these do-it-yourself [pest control Kitchener](https://www.ecopestcontrolinc.ca/) solutions.
