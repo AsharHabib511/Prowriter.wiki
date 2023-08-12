@@ -1,0 +1,6 @@
+If you are thinking about [selling your commercial property](https://www.lee-associates.net/), then I believe you should always list it. Why, well I’m a Commercial Broker so you might say that’s how I earn my living and that would be right to an extent, but brokers also do off-market transactions. The fact is by [listing your commercial property](https://www.lee-associates.net/) you will generally sell for more than those that are not. 
+Why, Competition
+A good Commercial Broker will create a competitive environment for your listed property and drive the price up to its highest possible point. He or she will have many marketing tools at their disposal, the better the broker the more channels. 
+A good broker will also shepherd you through the transaction process, avoiding potential pitfalls saving your time and money. 
+So, when does it make the most sense to do an off-market transaction? Well, when you are the buyer of course! 
+Ron Mgrublian is a Commercial Real Estate Broker focusing on [Industrial and Warehouse Properties](https://www.lee-associates.net/) with the Lee & Associates Los Angeles – Long Beach Southern California office.
