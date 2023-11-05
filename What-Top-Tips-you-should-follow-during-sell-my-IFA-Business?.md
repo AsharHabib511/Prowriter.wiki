@@ -1,0 +1,17 @@
+The worst blunder you can make during [sell my IFA](https://www.exitwithpurpose.com/) firm is failing to adapt your mindset. You have developed that company with blood, sweat, tears, and some eye-watering personal collateral. 
+All the business's inherent qualities owe something to you: the risks, the rewards, the relationships. You gave birth to it. Your client bank has been a labor of love, and now that you've decided to sell it, you want the new owner to know just how much you appreciate their support.
+Take the role of the buyer while conducting a valuation
+The value of your client bank may be lower than you expect. The value of your IFA firm depends entirely on the price an interested buyer is ready to pay. Potential buyers will only pay attention to the profits and growth potential you can prove. The things you think should add value to your IFA firm are not from the buyer's perspective.
+Customer can learn from data than from talking to any person
+More than information is needed for a successful bank sale to an IFA client. You need to be able to read the data and develop a story that will convince a buyer to make a purchase. 
+Excellent data should reveal the various ways in which your clientele might be divided. It should be specific, forthright, and straightforward to question. Build a solid foundation in your business's back office to handle client information in a centralized database.
+For a purchaser, profit is of utmost importance
+A buyer's focus over [how much is my IFA worth](https://www.exitwithpurpose.com/) will naturally be on the size of your client portfolio. This is because that is what will determine the success of your business. The prospective purchaser wants to know how your IFA firm's acquisition will affect their bottom line. 
+Well, the typical portfolio size they seek will likely be more than £200,000. Find the gold in your IFA client data (mentioned above) by digging around. The next step is to consider how that would appeal to a buyer.
+Justify the cost of your service
+You might take pride in going above and beyond for your customers. But a buyer need help to match how much is my IFA worth. Sometimes your current IFA clients are already paying for a standard bundle of services from you. This makes it much easier for a potential buyer to keep them on board. By standardizing as much of your service as possible, you make your company more appealing to potential buyers.
+Is it better to stay or leave at this time?
+More giant corporations to take advantage of investment and expansion opportunities that would otherwise be unavailable to them. Have a plan of action ready to sell my IFA. Just know exactly how you want the contract to be structured regarding future profits and your compensation.
+Secure your company's future
+Straight away secure company future to successfully [sell my IFA business](https://www.exitwithpurpose.com/). Have you expanded from a single person to a sizable staff without making the necessary investments in a scalable backend? Have you kept up with the latest tools for efficient file management, data gathering, and client communication? 
+Potential buyers will give more serious consideration to a company that has fully embraced technological advancements.
