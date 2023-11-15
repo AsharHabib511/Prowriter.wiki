@@ -1,0 +1,15 @@
+You need to have a firm grasp of the [IFA acquisition](https://www.exitwithpurpose.com/) process before you can even begin to consider about retiring. The first step is to learn how to value your IFA Company and how potential acquirers will evaluate it.
+The value of determining an IFA company's worth
+Without a ballpark figure for your available cash, it's next to impossible to plan. Who knows how often you'll be down at the golf course if you don't know whether this is going to give you a good deal!
+Following on from the last point, many may build their exit timeframe on the number they receive. A company may, for instance, decide that they aren't ready to sell right now. But in two years, they will have reached a size and stability where they can successfully pass over to an acquirer.
+When you let the proper people in, good things happen. Finding a buyer for [IFA exit strategy](https://www.exitwithpurpose.com/)  you can build a solid working connection with, who values your customers and can offer you a reasonable valuation that is likely to be near to what you end up getting is a crucial component of any departure.
+Top helpful tips on knowing how much is my IFA Worth 
+Tip no 1: A multiple of recurring income
+This is the most popular approach in use in the IFA exit strategy business. It's not hard to figure out. Just take a certain percentage of your regular income (RI) and multiply it by a certain number. However, there are several issues that you, as a merchant, should think about. 
+Typically, an acquirer will only consider a RI stream if it is contractually obligated. It has a verifiable service history, such as whether or not the seller has performed the service promised in the signed Terms of Business. Besides the guaranteed and verifiable income, there may be other sources of regular income that are valuable. 
+Tip no 2: A profit-based multiple (EBITDA)
+EBITDA multiples are increasingly being employed to evaluate IFA acquisition enterprises. Earnings before interest, tax, depreciation, and amortization are what the term refers to in particular. As a result, the profit figure is unaffected by taxation, by false accounting standards relating to the balance sheet, and by the means by which the business is financed. 
+We all know that many solo and smaller clinics are operated by their owners. Before a purchase, it is common practice for the owner and their partner to make a sizable pension contribution jointly in both of their names. The true value of a business can only be determined by working with the sellers to arrive at an adjusted EBITDA figure that indicates a post-sale EBITDA. 
+Tip no 3: A percentage of assets under advice or management 
+More typical in larger fund management firms where AUM is a more significant value driver. This is rarely used in IFA operations. As you can see from my remarks above, and below, this technique doesn't allow for the various intricacies of evaluating IFA businesses.
+But these are merely the tip of [how much is my IFA worth](https://www.exitwithpurpose.com/) that goes into making an acquisition or getting ready to sell.
