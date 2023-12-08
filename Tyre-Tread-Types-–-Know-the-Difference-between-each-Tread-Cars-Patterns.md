@@ -1,0 +1,15 @@
+The part of a tire that actually touches the road is called the tread. A better grip is achieved with a bigger contact area on [cars patterns](https://www.kavaca.pro/smart-cut). That is why race car tyres are wider; this allows for the maximum contact patch. 
+Additionally, the lack of grooves in the tread of some race vehicles' tires allows for complete ground contact. Consequently, they get an excellent hold. Slick tyres are what they're called. However, due to their inability to displace water on wet surfaces, these tires are banned for use on conventional roadways and pose a significant safety risk due to hydroplaning.
+There are three main types of tyre tread car patterns
+Tyre tread patterns can be broadly classified into three categories:
+1. Symmetrical thread pattern 
+These tires are standard on most vehicles and have a plain tread pattern. Well, the tread pattern on both the inside and outside of the tire is same. These tires are known as symmetric tyres. The fact that these tires may spin in any direction is where the name "multi-directional" comes from. 
+Any side of the vehicle can accommodate their placement. Because of this, they become less expensive to purchase and replace. Even on dry surfaces, they offer excellent traction. Wet roads aren't their strong suit because of their simplistic tread pattern.
+2. Asymmetric tread pattern
+Both the inside and outside of these tires feature distinct tread [motorcycles patterns](https://www.kavaca.pro/smart-cut). In dry conditions, the big blocks of the outer tread provide superior traction and cornering stability. But in wet conditions, the smaller blocks and more grooves of the inner tread provide superior traction. This tyre's design makes it suitable for use in both dry and wet weather. 
+Yet, there's a certain manner to put these tires onto the car due to the two distinct tread patterns, which differ from multi-directional or symmetric tyres. A mark appears on the sidewall of the tire indicating which portion must be exposed to the outside. Performance automobiles often use these tires. The Michelin Pilot Sport is a famous asymmetric tire that is often seen on high-performance vehicles.
+3. Directional tread pattern
+Tires made with directional tread [cars patterns](https://www.kavaca.pro/smart-cut) can only go in one way and have a pattern that looks like an arrow. On the sidewall, you can see an arrow that shows you which way to put them on. Quicker water displacement is made possible by the tread pattern's arrow-shaped form. 
+They're great for winter tyres and work wonders when it rains. Due to their one-sided and one-way installation, these tires aren't as adaptable as the other two varieties.
+Conclusion
+Generally speaking, you shouldn't mix and match tire tread motorcycles patterns. Never combine different brands, sizes, or types of tires for best performance. For optimal safety and performance, when you buy new tires, be sure to match the brand and model with the old ones. Stop by your local tire store for professional guidance the next time you need a new set of tires.
